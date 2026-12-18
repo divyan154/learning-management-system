@@ -49,7 +49,7 @@ const register = async (req, res) => {
     res.render("auth/login");
   } catch (error) {
     console.error("Registration error:", error);
-    res.status(500).render("register", {
+    res.status(500).render("auth/register", {
       errors: [{ msg: "Server error during registration" }],
     });
   }
